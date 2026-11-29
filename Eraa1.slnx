@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Eraa1/Eraa1.csproj" />
   <Project Path="Task1/Task1.csproj" />
+  <Project Path="TaskReserch/TaskReserch.csproj" />
 </Solution>
